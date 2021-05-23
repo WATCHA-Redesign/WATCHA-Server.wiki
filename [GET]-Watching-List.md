@@ -18,17 +18,17 @@
             "data": {
                 "mainWatching": [
                     {
-                        "image": "",
+                        "image": "https://~",
                         "title": "캐롤",
                         "progress": 20
                     },
                     {
-                        "image": "",
+                        "image": "https://~",
                         "title": "검정고무신",
                         "progress": 50
                     },
                     {
-                        "image": "",
+                        "image": "https://~",
                         "title": "시카고",
                         "progress": 80
                     }
