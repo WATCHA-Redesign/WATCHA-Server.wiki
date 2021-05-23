@@ -20,14 +20,14 @@
             "data": {
                 "mainPedia": [
                     {
-                        "image": "",
+                        "image": "https://~",
                         "title": "거침없이 무야호",
                         "titleDetail": "거침없이 하이킥: 에피소드 157",
                         "watchingNum": 27,
                         "nickname": "봉준호사랑해"
                     },
                     {
-                        "image": "",
+                        "image": "https://~",
                         "title": "대만영화",
                         "titleDetail": "상견니",
                         "watchingNum": 29,
