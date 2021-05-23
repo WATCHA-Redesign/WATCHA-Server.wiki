@@ -1,4 +1,4 @@
-# WATCHA-Server
+# WATCHA Redesign-Server API 명세서
 
 # MainView
 | Method | API Name | Link |
