@@ -1,6 +1,7 @@
 # WATCHA Redesign-Server API 명세서
 
-# MainView
+## Base Url: 
+## MainView
 | Method | API Name | Link |
 | :-----: | :-----: | :-----: |
 | Get | Main Banner | [이동](https://github.com/WATCHA-Redesign/WATCHA-Server/wiki/%5BGET%5D-Main-Banner) |
