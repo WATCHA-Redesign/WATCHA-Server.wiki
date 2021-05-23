@@ -17,15 +17,15 @@
             "data": {
                 "mainRecommend": [
                     {
-                        "image": "",
+                        "image": "https://~",
                         "title": "싱스트리트"
                     },
                     {
-                        "image": "",
+                        "image": "https://~",
                         "title": "하하네"
                     },
                     {
-                        "image": "",
+                        "image": "https://~",
                         "title": "드림걸즈"
                     }
                 ]
