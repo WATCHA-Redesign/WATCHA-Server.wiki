@@ -1,6 +1,6 @@
 # WATCHA Redesign-Server API 명세서
 
-## Base Url: 
+## Base URI: 
 ## MainView
 | Method | API Name | Link |
 | :-----: | :-----: | :-----: |
