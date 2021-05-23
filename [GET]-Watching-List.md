@@ -39,9 +39,10 @@
 
 - SERVER ERROR
 
+
     ```json
-    {
-    	"status": 500,
-    	"message": "Server Error"
-    }
+        {
+            "status": 500,
+            "message": "Server Error"
+        }
     ```
