@@ -12,7 +12,7 @@
 ### SearchView
 | Method | API Name | Path | Info | Dev |
 | :-----: | :-----: | :-----: | :-----: | :-----: |
-| GET | Popular Search | `~/api/searchpage/popular` | [이동]() | sumi |
-| GET | High Score Recommendation | `~/api/searchpage/high` |[이동]() | sumi |
-| GET | Watcha Collection | `~/api/searchpage/collection` |[이동]() | sumi |
-| GET | Movie Mate | `~/api/searchpage/mate` |[이동]() | sumi |
+| GET | Popular Search | `~/api/searchpage/popular` | [이동](https://github.com/WATCHA-Redesign/WATCHA-Server/wiki/%5BGET%5DPopular-Search) | sumi |
+| GET | High Score Recommendation | `~/api/searchpage/high` |[이동](https://github.com/WATCHA-Redesign/WATCHA-Server/wiki/%5BGET%5D-High-Score-Recommendation) | sumi |
+| GET | Watcha Collection | `~/api/searchpage/collection` |[이동](https://github.com/WATCHA-Redesign/WATCHA-Server/wiki/%5BGET%5D-Watcha-Collection) | sumi |
+| GET | Movie Mate | `~/api/searchpage/mate` |[이동](https://github.com/WATCHA-Redesign/WATCHA-Server/wiki/%5BGET%5D-Movie-Mate) | sumi |
