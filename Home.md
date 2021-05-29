@@ -12,7 +12,7 @@
 ### SearchView
 | Method | API Name | Path | Info | Dev |
 | :-----: | :-----: | :-----: | :-----: | :-----: |
-| GET | Popular Search | `~/api/searchpage/Popular` | [이동]() | sumi |
-| GET | High Score Recommendation | `~/api/searchpage/High` |[이동]() | sumi |
-| GET | Watcha Collection | `~/api/searchpage/Collection` |[이동]() | sumi |
-| GET | Movie Mate | `~/api/searchpage/Mate` |[이동]() | sumi |
+| GET | Popular Search | `~/api/searchpage/popular` | [이동]() | sumi |
+| GET | High Score Recommendation | `~/api/searchpage/high` |[이동]() | sumi |
+| GET | Watcha Collection | `~/api/searchpage/collection` |[이동]() | sumi |
+| GET | Movie Mate | `~/api/searchpage/mate` |[이동]() | sumi |
