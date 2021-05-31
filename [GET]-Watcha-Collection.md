@@ -15,7 +15,7 @@
             "success": true,
             "message": "컬렉션 조회 성공",
             "data": {
-                "mainPedia": [
+                "searchCollection": [
                     {
                         "title": "배우의 영상화보 모음집",
                         "nickname": "푸른바다"
