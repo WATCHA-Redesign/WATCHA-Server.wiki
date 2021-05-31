@@ -22,11 +22,11 @@
                     },
                     {
                         "image": "https://~",
-                        "title": "하하네"
+                        "title": "드림걸즈"
                     },
                     {
                         "image": "https://~",
-                        "title": "드림걸즈"
+                        "title": "하하네"
                     }
                 ]
             }
