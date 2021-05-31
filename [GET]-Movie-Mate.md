@@ -15,7 +15,7 @@
             "success": true,
             "message": "영화 메이트 조회 성공",
             "data": {
-                "mainPedia": [
+                "searchMate": [
                     {
                         "name": "봉준호",
                         "role": "false"
